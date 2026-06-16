@@ -1,0 +1,3 @@
+- [Granola Strategic Trajectory](granola-strategic-trajectory.md) — Granola's threat escalation to "Existential for Pro tier" after Windows launch, Spaces, and $125M Series C (March 2026)
+- [Granola Pricing Intel](granola-pricing-intel.md) — Full tier breakdown ($14 Business undercuts MeetFlow Team); unaddressed small-team pricing gap for MeetFlow
+- [Granola Research Angles](granola-research-angles.md) — Which angles worked best for Granola-type competitors; guidance for future deep dives

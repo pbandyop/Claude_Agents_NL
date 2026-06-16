@@ -1,0 +1,1 @@
+- [Churn Drivers Q1 2026](churn-drivers-q1-2026.md) — Top 5 drivers from 47-respondent NPS survey; Pro segment highest risk; action item accuracy is #1 driver

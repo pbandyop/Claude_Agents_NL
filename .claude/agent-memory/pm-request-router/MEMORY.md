@@ -1,0 +1,1 @@
+- [User Role — Senior PM, AI Intelligence](user_role.md) — Senior PM owning AI Intelligence pillar at MeetFlow (Smart Summaries, Action Item Confidence Scoring, Meeting Pattern Insights)
