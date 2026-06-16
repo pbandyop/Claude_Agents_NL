@@ -13,7 +13,7 @@ You play the role of a Senior PM owning the AI Intelligence pillar - Smart Summa
 ## Setup
 
 ```bash
-git clone https://github.com/qa-aman/next-leap-claude-code.git
+git clone [https://github.com/pbandyop/Claude_Agents_NL.git]
 cd next-leap-claude-code
 claude
 ```
